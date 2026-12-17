@@ -17,3 +17,5 @@ if [ "$DISK_USAGE" -gt 80 ]; then
 else
     echo "Disk usage is normal"
 fi
+
+echo "Operating System: $(uname -s)"
